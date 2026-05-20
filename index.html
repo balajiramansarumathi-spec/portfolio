@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balaji Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Link to our simple CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbarNav">
+
+    <!-- ================= Navbar ================= -->
+    <nav class="navbar navbar-expand-lg bg-white fixed-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand logo fw-bold m-0 text-dark" href="#home">Balaji's-folio</a>
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav nav-links gap-lg-4 text-center mt-3 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= Home Section ================= -->
+    <section id="home" class="hero d-flex align-items-center min-vh-100 pt-5 mt-4">
+        <div class="container">
+            <div
+                class="row align-items-center justify-content-between flex-column-reverse flex-md-row text-center text-md-start mt-4 mt-md-0">
+                <div class="col-md-6 hero-text mt-5 mt-md-0">
+                    <p class="greeting text-muted fw-medium mb-2 fs-5">Hello, I'm</p>
+                    <h2 class="display-3 fw-bold text-dark mb-3">Balaji</h2>
+                    <p class="subtitle fs-4 text-secondary mb-4">Motivated Full Stack Web Developer skilled in creating
+                        modern, responsive, and user-friendly web applications using frontend and backend technologies.
+                        Passionate about clean design, problem-solving, and building impactful digital experiences.</p>
+                    <a href="#contact" class="btn custom-btn rounded-pill px-5 py-3 fw-semibold shadow-sm">Hire Me</a>
+                </div>
+                <div class="col-md-5 hero-image mb-4 mb-md-0">
+                    <!-- Ensure you have a picture named "profile.jpg" in the same folder -->
+                    <img src="./images/d2e3541f-eaf1-4542-b8bf-a664b0f785d7.jpg" alt="Balaji Profile Image"
+                        class="img-fluid rounded-circle shadow-lg border border-5 border-white w-75 mx-auto d-block"
+                        style="max-width: 350px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Content Section ================= -->
+    <section id="about" class="about py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold section-title">About Me</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <p class="lead text-muted lh-lg mb-0">I am a passionate developer who loves creating clean, modern,
+                        and responsive digital experiences. My
+                        approach focuses on minimalism, clean layout structures, and producing high-quality work that
+                        brings
+                        ideas to life effortlessly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= Services Section ================= -->
+    <section id="services" class="services py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold section-title">My Services</h2>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <!-- Service 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100 border-0 p-4 text-center shadow-sm">
+                        <div class="card-body">
+                            <div class="icon-wrap mb-4 fs-1" style="color: #6c63ff;">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <h3 class="card-title h4 mb-3 fw-bold text-dark">Web Development</h3>
+                            <p class="card-text text-muted mb-0">Responsive and modern websites using HTML, CSS,
+                                JavaScript and React JS.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100 border-0 p-4 text-center shadow-sm">
+                        <div class="card-body">
+                            <div class="icon-wrap mb-4 fs-1" style="color: #6c63ff;">
+                                <i class="fa-solid fa-pen-nib"></i>
+                            </div>
+                            <h3 class="card-title h4 mb-3 fw-bold text-dark">Frontend Design</h3>
+                            <p class="card-text text-muted mb-0">Clean UI design with Bootstrap and responsive layouts
+                                for all devices.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100 border-0 p-4 text-center shadow-sm">
+                        <div class="card-body">
+                            <div class="icon-wrap mb-4 fs-1" style="color: #6c63ff;">
+                                <i class="fa-solid fa-mobile-screen"></i>
+                            </div>
+                            <h3 class="card-title h4 mb-3 fw-bold text-dark">Responsive Design</h3>
+                            <p class="card-text text-muted mb-0">Mobile-friendly websites with smooth user experience
+                                and modern styling.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Projects Section ================= -->
+    <section id="projects" class="projects py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold section-title">Projects</h2>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <!-- Project 1 -->
+                <div class="col-sm-12 col-md-6 col-lg-5">
+                    <div
+                        class="card project-card h-100 border-0 p-4 text-center align-items-center justify-content-center shadow-sm">
+                        <div class="card-body">
+                            <div class="icon-wrap mb-4 text-primary fs-1">
+                                <i class="fa-solid fa-envelope-open-text"></i>
+                            </div>
+                            <h3 class="card-title h4 mb-3 fw-bold text-dark">Emailer Design</h3>
+                            <p class="card-text text-muted mb-0">A responsive email template crafted using semantic HTML
+                                and
+                                custom CSS, focusing on a clean and structured layout.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="col-sm-12 col-md-6 col-lg-5">
+                    <div
+                        class="card project-card h-100 border-0 p-4 text-center align-items-center justify-content-center shadow-sm">
+                        <div class="card-body">
+                            <div class="icon-wrap mb-4 text-primary fs-1">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </div>
+                            <h3 class="card-title h4 mb-3 fw-bold text-dark">Cart App</h3>
+                            <p class="card-text text-muted mb-0">A dynamic shopping cart UI showcasing flexbox
+                                structure,
+                                interactive states, and engaging user interfaces.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Contact Section ================= -->
+    <section id="contact" class="contact py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold section-title">Contact</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <div class="form-container bg-white p-4 p-md-5 rounded-4 shadow-sm border position-relative">
+                        <form class="contact-form" action="#success-modal" method="GET">
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control form-control-lg bg-light border-0 rounded-3"
+                                        name="name" placeholder="Full Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control form-control-lg bg-light border-0 rounded-3"
+                                        name="email" placeholder="Email Address" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control form-control-lg bg-light border-0 rounded-3"
+                                    name="subject" placeholder="Subject" required>
+                            </div>
+                            <div class="mb-4">
+                                <textarea class="form-control form-control-lg bg-light border-0 rounded-3"
+                                    name="message" rows="5" placeholder="Message" required></textarea>
+                            </div>
+                            <!-- Actual Submit button -->
+                            <button type="submit" class="btn custom-btn w-100 py-3 rounded-3 fw-bold shadow-sm mb-0">Submit</button>
+                        </form>
+
+                        <!-- Success Modal Overlay using :target -->
+                        <div id="success-modal" class="success-modal-overlay">
+                            <div class="success-modal-content text-center p-4 p-md-5 rounded-4 shadow-lg bg-white position-relative">
+                                <!-- Close button (X) -->
+                                <a href="#contact" class="close-modal-btn position-absolute top-0 end-0 mt-3 me-4 text-muted fs-4 text-decoration-none">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </a>
+                                
+                                <div class="modal-icon text-success mb-4 mt-2" style="font-size: 4rem;">
+                                    <i class="fa-regular fa-circle-check"></i>
+                                </div>
+                                <h3 class="fw-bold text-dark mb-3 h4">Message Submitted Successfully ✅</h3>
+                                <p class="text-muted mb-4 pb-2">Thank you for reaching out! I have received your message and will get back to you as soon as possible.</p>
+                                
+                                <!-- Close button (bottom) -->
+                                <a href="#contact" class="btn btn-dark px-5 py-2 rounded-pill fw-semibold shadow-sm text-decoration-none">Close</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Footer ================= -->
+    <footer class="bg-dark text-white text-center py-5">
+        <div class="container">
+            <div class="social-icons mb-4 d-flex justify-content-center gap-4">
+                <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                    <i class="bi bi-github"></i>
+                </a>
+                <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-link" title="Twitter (X)">
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+            </div>
+            <p class="mb-0 text-white-50 fs-6 fw-light">&copy; 2026 Balaji Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
